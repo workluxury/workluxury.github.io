@@ -2239,12 +2239,13 @@ form.addEventListener('submit', e => {
   }
 
   const lines = [
-    '*طلب جديد عبر موقع Work Luxury*',
+    '*طلب جديد عبر موقع WORK LUXURY*',
     `• *الاسم / الجهة:* ${nameVal}`,
     `• *رقم الجوال:* ${phoneVal}`,
     `• *الخدمة المطلوبة:* ${serviceVal}`
   ];
   if (msgVal) lines.push(`• *تفاصيل الطلب:* ${msgVal}`);
+  lines.push('https://workluxury.github.io/');
   const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(lines.join('\n'))}`;
 
   // Silent backup log to Google Sheet without blocking WhatsApp redirect
