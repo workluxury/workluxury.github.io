@@ -460,6 +460,7 @@ nav a.active::after{
 
 /* ── CARDS ── */
 .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;}
+@media(min-width:993px){.services-section .service-energy{grid-column:1 / -1;}}
 .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
 .grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;}
 .card{
@@ -1113,7 +1114,7 @@ footer{
       <div class="card reveal delay-1">
         <div class="card-icon"><i class="fas fa-ship"></i></div>
         <h3 data-i18n="srv.1.t">التوريدات والاستيراد والتصدير</h3>
-        <p data-i18n="srv.1.p">إدارة وتسهيل العمليات التجارية الدولية، وتوفير خطوط توريد موثوقة للشركات والمشاريع الكبرى.</p>
+        <p data-i18n="srv.1.p">إدارة وتسهيل سلاسل الإمداد الدولية للسلع الصناعية، المواد الخام السائبة، والقطاعات الاستراتيجية، عبر آليات تعاقدية ومصرفية منضبطة تلبي أعلى معايير الموثوقية للمشاريع الكبرى.</p>
       </div>
       <div class="card reveal delay-2">
         <div class="card-icon"><i class="fas fa-chart-line"></i></div>
@@ -1154,6 +1155,11 @@ footer{
         <div class="card-icon"><i class="fas fa-hard-hat"></i></div>
         <h3 data-i18n="srv.9.t">التطوير والبناء</h3>
         <p data-i18n="srv.9.p">شركة رياض الخزامى: خدمات تصميم وبناء وتطوير مع التزام بالجودة العالية والتسليم في الوقت المحدد.</p>
+      </div>
+      <div class="card reveal service-energy">
+        <div class="card-icon"><i class="fas fa-solar-panel" aria-hidden="true"></i></div>
+        <h3 data-i18n="srv.energy.t">مشاريع الطاقة والبنية التحتية</h3>
+        <p data-i18n="srv.energy.p">تطوير وهيكلة الشراكات الاستثمارية في مشاريع الطاقة المتجددة والبنية التحتية، وربط الأصول الواعدة بشبكة المستثمرين والشركاء التقنيين دولياً.</p>
       </div>
     </div>
   </div>
@@ -1262,7 +1268,7 @@ footer{
       <div class="card reveal delay-4">
         <div class="card-icon"><i class="fas fa-map-marked-alt"></i></div>
         <h3 data-i18n="exp.4.t">التركيز الإقليمي</h3>
-        <p data-i18n="exp.4.p">تتركز عملياتنا في أسواق الخليج والشرق الأوسط مع الحفاظ على التعرض الدولي لإدارة الفرص عبر الحدود.</p>
+        <p data-i18n="exp.4.p">تتركز عملياتنا الاستراتيجية في أسواق الخليج والشرق الأوسط، مع توسع نشط في الأسواق الأفريقية (شرق وشمال أفريقيا) وشبكة شراكات دولية ممتدة.</p>
       </div>
       <div class="card reveal delay-1">
         <div class="card-icon"><i class="fas fa-globe-americas"></i></div>
@@ -1514,6 +1520,7 @@ footer{
   <div class="footer-legal">
     <button type="button" data-legal="privacy" data-i18n="legal.privacy">سياسة الخصوصية</button>
     <button type="button" data-legal="risk" data-i18n="legal.risk">إخلاء المسؤولية الاستثمارية</button>
+    <button type="button" data-legal="governance" data-i18n="legal.governance" aria-haspopup="dialog" aria-controls="legal-modal">الحوكمة والامتثال</button>
   </div>
   <div class="footer-copy" data-i18n="footer.copy">© <strong style="color:var(--gold);">WORK LUXURY</strong> — جميع الحقوق محفوظة. استثمارات، تجارة دولية، وتجهيزات طبية بسرية واحترافية تامة.</div>
   <div class="footer-dev" data-i18n="footer.dev">تطوير <strong>أحمد ممدوح</strong></div>
@@ -1594,7 +1601,9 @@ const EN_MAP = {
   'srv.tag': 'What We Offer',
   'srv.title': 'Core Services',
   'srv.1.t': 'Supply, Import & Export',
-  'srv.1.p': 'Managing and facilitating international trade operations while providing reliable supply lines for major enterprises and flagship projects.',
+  'srv.1.p': "Managing and facilitating international supply chains for industrial goods, bulk commodities, and strategic sectors through disciplined contractual and banking frameworks that meet the highest reliability standards for major projects.",
+  'srv.energy.t': "Energy & Infrastructure Projects",
+  'srv.energy.p': "Developing and structuring investment partnerships in renewable energy and infrastructure projects, connecting promising assets with a global network of investors and technical partners.",
   'srv.2.t': 'Investment Services',
   'srv.2.p': 'Structured capital deployment, private placements, and diversified growth strategies tailored to evolving market conditions.',
   'srv.3.t': 'Trading Services',
@@ -1636,7 +1645,7 @@ const EN_MAP = {
   'exp.3.t': 'Performance Measurement',
   'exp.3.p': 'Performance is tracked via transparent benchmarks and structured reports—prioritizing consistency over speculation.',
   'exp.4.t': 'Regional Focus',
-  'exp.4.p': 'Operations are primarily focused on the Gulf and Middle East markets while maintaining international exposure.',
+  'exp.4.p': "Our strategic operations are anchored in the Gulf and Middle East markets, with active expansion across Africa (East and North Africa) and a broad network of international partnerships.",
   'exp.5.t': 'Leadership',
   'exp.5.p': 'Our leadership combines financial expertise, operational discipline, and strategic insight with centralized governance.',
   'exp.6.t': 'Why Work Luxury?',
@@ -1712,6 +1721,7 @@ const EN_MAP = {
   'footer.profile': 'Download Profile PDF',
   'legal.privacy': 'Privacy Policy',
   'legal.risk': 'Investment Risk Disclosure',
+  'legal.governance': "Governance & Compliance",
   'footer.copy': '© <strong style="color:var(--gold);">WORK LUXURY</strong> — All rights reserved. Investments, international trade, and medical solutions with complete confidentiality.',
   'footer.dev': 'Developed by <strong>Ahmed Mamdouh</strong>'
 };
@@ -2170,6 +2180,10 @@ const LEGAL_DATA = {
       body: 'Work Luxury is committed to strict confidentiality and client data protection. Information submitted via our contact form is used solely to evaluate partnership, supply, or investment inquiries and communicate with the requester, and is never shared with unauthorized third parties.'
     }
   },
+  governance: {
+    ar: { title: "الحوكمة والامتثال", body: "تلتزم شركة رفاهية عمل التجارية بأعلى معايير الحوكمة المؤسسية والامتثال المصرفي الدولي، بما يشمل سياسات اعرف عميلك (KYC)، ومكافحة غسل الأموال، والتحقق من المنشأ والالتزام بالعقوبات الدولية في كافة تعاملاتها التجارية." },
+    en: { title: "Governance & Compliance", body: "Rafahiyat Amal Trading Company is committed to the highest standards of corporate governance and international banking compliance, including Know Your Customer (KYC) protocols, anti-money laundering (AML) measures, origin verification, and full adherence to international sanctions across all commercial transactions." }
+  },
   risk: {
     ar: {
       title: 'إخلاء المسؤولية الاستثمارية',
@@ -2182,9 +2196,14 @@ const LEGAL_DATA = {
   }
 };
 const legalModal = document.getElementById('legal-modal');
+let governanceTrigger = null;
 function closeLegalModal() {
   legalModal.classList.remove('open');
   document.body.classList.remove('no-scroll');
+  if (governanceTrigger) {
+    governanceTrigger.focus();
+    governanceTrigger = null;
+  }
 }
 document.querySelectorAll('[data-legal]').forEach(btn => {
   btn.addEventListener('click', () => {
@@ -2194,12 +2213,21 @@ document.querySelectorAll('[data-legal]').forEach(btn => {
     document.getElementById('legal-modal-body').textContent = doc.body;
     legalModal.classList.add('open');
     document.body.classList.add('no-scroll');
+    if (btn.dataset.legal === 'governance') {
+      governanceTrigger = btn;
+      document.getElementById('legal-modal-close').focus();
+    }
   });
 });
 document.getElementById('legal-modal-close').addEventListener('click', closeLegalModal);
 legalModal.addEventListener('click', e => { if (e.target === legalModal) closeLegalModal(); });
 
 document.addEventListener('keydown', e => {
+  if (e.key === 'Tab' && governanceTrigger && legalModal.classList.contains('open')) {
+    e.preventDefault();
+    document.getElementById('legal-modal-close').focus();
+    return;
+  }
   if (e.key === 'Escape') {
     closeNav();
     closeMedModal();
