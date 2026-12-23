@@ -445,6 +445,11 @@ nav a.active::after{
 .center{text-align:center;}
 .center .section-sub,.center .gold-rule{margin-left:auto;margin-right:auto;}
 
+.standalone-section{background:var(--dark3);scroll-margin-top:80px;}
+.standalone-section .card-icon{margin-inline:auto;}
+.standalone-section .gold-rule{margin-bottom:24px;}
+.standalone-copy{max-width:740px;margin-inline:auto;color:var(--text-muted);font-size:16px;line-height:1.9;}
+
 /* ── REVEAL ── */
 .reveal{opacity:0;transform:translateY(36px);transition:opacity .75s ease,transform .75s ease;}
 .reveal.visible{opacity:1;transform:translateY(0);}
@@ -460,7 +465,6 @@ nav a.active::after{
 
 /* ── CARDS ── */
 .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;}
-@media(min-width:993px){.services-section .service-energy{grid-column:1 / -1;}}
 .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
 .grid-4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;}
 .card{
@@ -1103,6 +1107,17 @@ footer{
 
 <div class="gold-divider"></div>
 
+<section class="standalone-section" id="supply-import-export" aria-labelledby="supply-import-export-title">
+  <div class="section-wrap center">
+    <div class="card-icon reveal" aria-hidden="true"><i class="fas fa-ship"></i></div>
+    <h2 class="section-title reveal" id="supply-import-export-title" data-i18n="srv.1.t">التوريدات والاستيراد والتصدير</h2>
+    <div class="gold-rule reveal" aria-hidden="true"></div>
+    <p class="standalone-copy reveal" data-i18n="srv.1.p">إدارة وتسهيل سلاسل الإمداد الدولية للسلع الصناعية، المواد الخام السائبة، والقطاعات الاستراتيجية، عبر آليات تعاقدية ومصرفية منضبطة تلبي أعلى معايير الموثوقية للمشاريع الكبرى.</p>
+  </div>
+</section>
+
+<div class="gold-divider"></div>
+
 <!-- SERVICES -->
 <section class="services-section" id="services">
   <div class="section-bg-img"></div>
@@ -1111,11 +1126,6 @@ footer{
     <h2 class="section-title center reveal" data-i18n="srv.title">الخدمات الأساسية</h2>
     <div class="gold-rule center reveal"></div>
     <div class="grid-3">
-      <div class="card reveal delay-1">
-        <div class="card-icon"><i class="fas fa-ship"></i></div>
-        <h3 data-i18n="srv.1.t">التوريدات والاستيراد والتصدير</h3>
-        <p data-i18n="srv.1.p">إدارة وتسهيل سلاسل الإمداد الدولية للسلع الصناعية، المواد الخام السائبة، والقطاعات الاستراتيجية، عبر آليات تعاقدية ومصرفية منضبطة تلبي أعلى معايير الموثوقية للمشاريع الكبرى.</p>
-      </div>
       <div class="card reveal delay-2">
         <div class="card-icon"><i class="fas fa-chart-line"></i></div>
         <h3 data-i18n="srv.2.t">خدمات الاستثمار</h3>
@@ -1265,11 +1275,6 @@ footer{
         <h3 data-i18n="exp.3.t">قياس الأداء</h3>
         <p data-i18n="exp.3.p">يتم قياس الأداء من خلال مقاييس شفافة وتقارير منظمة. نحن نعطي الأولوية للاتساق على المضاربة.</p>
       </div>
-      <div class="card reveal delay-4">
-        <div class="card-icon"><i class="fas fa-map-marked-alt"></i></div>
-        <h3 data-i18n="exp.4.t">التركيز الإقليمي</h3>
-        <p data-i18n="exp.4.p">تتركز عملياتنا الاستراتيجية في أسواق الخليج والشرق الأوسط، مع توسع نشط في الأسواق الأفريقية (شرق وشمال أفريقيا) وشبكة شراكات دولية ممتدة.</p>
-      </div>
       <div class="card reveal delay-1">
         <div class="card-icon"><i class="fas fa-globe-americas"></i></div>
         <h3 data-i18n="exp.7.t">المنظور العالمي</h3>
@@ -1291,6 +1296,17 @@ footer{
         <p data-i18n="exp.6.p">يختار العملاء Work Luxury من أجل الحوكمة والتكتم والتنفيذ المنضبط. نهجنا يوازن بين الطموح والوعي بالمخاطر.</p>
       </div>
     </div>
+  </div>
+</section>
+
+<div class="gold-divider"></div>
+
+<section class="standalone-section" id="regional-focus" aria-labelledby="regional-focus-title">
+  <div class="section-wrap center">
+    <div class="card-icon reveal" aria-hidden="true"><i class="fas fa-map-marked-alt"></i></div>
+    <h2 class="section-title reveal" id="regional-focus-title" data-i18n="exp.4.t">التركيز الإقليمي</h2>
+    <div class="gold-rule reveal" aria-hidden="true"></div>
+    <p class="standalone-copy reveal" data-i18n="exp.4.p">تتركز عملياتنا الاستراتيجية في أسواق الخليج والشرق الأوسط، مع توسع نشط في الأسواق الأفريقية (شرق وشمال أفريقيا) وشبكة شراكات دولية ممتدة.</p>
   </div>
 </section>
 
@@ -1510,8 +1526,10 @@ footer{
   <div class="footer-links">
     <a href="#about" data-i18n="nav.about">نظرة عامة</a>
     <a href="#services" data-i18n="nav.services">الخدمات</a>
+    <a href="#supply-import-export" data-i18n="srv.1.t">التوريدات والاستيراد والتصدير</a>
     <a href="#medical" data-i18n="nav.medical">التجهيزات الطبية</a>
     <a href="#experience" data-i18n="nav.experience">تجربة العملاء</a>
+    <a href="#regional-focus" data-i18n="exp.4.t">التركيز الإقليمي</a>
     <a href="#sub-brands" data-i18n="nav.brands">العلامات المدارة</a>
     <a href="#partners" data-i18n="nav.partners">شركاؤنا</a>
     <a href="#contact" data-i18n="nav.contact">تواصل معنا</a>
