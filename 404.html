@@ -1,0 +1,27 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>الصفحة غير موجودة | Work Luxury</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at bottom left,#183b39,transparent 68%),#101114;color:#fff9eb;font:17px/1.7 Arial,sans-serif;min-height:100svh;display:grid;place-items:center;border-block:3px solid #c59951}main{text-align:center;padding:36px 18px;max-width:690px}svg{width:68px;display:block;margin:auto auto 12px}strong{font:22px Georgia;letter-spacing:.14em;color:#ecc780}b{display:block;font:clamp(82px,17vw,160px)/1.2 Georgia;color:#ebc37e;margin-top:22px}h1{font-size:clamp(25px,4vw,40px);margin:0}p{color:#e0dcd5;margin:12px 0 26px}nav{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}a{color:#f6d297;border:1px solid #b9975b;border-radius:6px;text-decoration:none;padding:10px 20px}a:first-child,a:hover{background:#ecc780;color:#131514}button{background:none;border:0;color:#eee;cursor:pointer;margin:24px auto;padding:10px;font-size:16px}</style></head>
+<body><main><svg fill="none" viewbox="0 0 100 80" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<linearGradient gradientUnits="userSpaceOnUse" id="wl-g" x1="0" x2="100" y1="0" y2="80">
+<stop offset="0%" stop-color="#FFE08E"></stop>
+<stop offset="50%" stop-color="#E6B655"></stop>
+<stop offset="100%" stop-color="#B07E24"></stop>
+</linearGradient>
+</defs>
+<path d="M0 0 H29 V2.8 H20.5 L46.2 63.5 L41.2 80 L7.2 2.8 H0 Z" fill="url(#wl-g)"></path>
+<path d="M34.5 0 H63.5 V2.8 H55 L79.8 62.5 L96.2 18 H86.2 V15.2 H100 L75.2 80 L41.5 2.8 H34.5 Z" fill="url(#wl-g)"></path>
+</svg><strong>WORK LUXURY</strong><b>404</b><h1>الصفحة غير موجودة</h1><p>قد يكون الرابط قديمًا. يمكنك العودة إلى الرئيسية أو تصفّح خدماتنا.</p><nav><a href="/index.html">الرئيسية</a><a href="/index.html#services">الخدمات</a><a href="/contact.html">تواصل معنا</a></nav><button type="button">English</button></main>
+<script>
+const langBtn=document.querySelector('button');
+function change(en){
+ const root=location.protocol==='file:'?'./':'/';
+ document.documentElement.lang=en?'en':'ar';document.documentElement.dir=en?'ltr':'rtl';
+ document.querySelector('h1').textContent=en?'Page not found':'الصفحة غير موجودة';
+ document.title=document.querySelector('h1').textContent+' | Work Luxury';
+ document.querySelector('p').textContent=en?'This link may be out of date. Return home or browse our services.':'قد يكون الرابط قديمًا. يمكنك العودة إلى الرئيسية أو تصفّح خدماتنا.';
+ document.querySelectorAll('a').forEach((a,i)=>{a.href=root+(en?'en-':'')+['index.html','index.html#services','contact.html'][i];a.textContent=(en?['Home','Services','Contact us']:['الرئيسية','الخدمات','تواصل معنا'])[i]});
+ langBtn.textContent=en?'العربية':'English'
+}
+change(location.pathname.includes('/en-'));langBtn.onclick=()=>change(document.documentElement.lang==='ar');
+</script></body></html>

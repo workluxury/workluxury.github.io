@@ -1,0 +1,34 @@
+#about .wlStory{display:grid;grid-template-columns: .94fr 1.12fr;gap:clamp(28px,5vw,84px);align-items:stretch}
+#about .wlLead{display:flex;flex-direction:column;justify-content:center;position:relative;isolation:isolate;overflow:hidden;border-radius:12px;padding:clamp(28px,3vw,58px);background:linear-gradient(135deg,#101216 30%,#173335);color:#fffcf5}
+.wlLead:before{content:"W";position:absolute;font:360px/1 Georgia;inset-inline-end:-52px;top:-70px;color:#edc57a0d;z-index:-1}
+#about .wlLead small,#about .wlPrinciples b{color:#edc482}
+#about .wlLead h2{color:#fffaf2;margin:12px 0 18px;font-size:clamp(28px,3vw,48px);line-height:1.3}
+#about .wlLead p{color:#edece7;font-size:clamp(16px,1.3vw,20px);line-height:1.95;margin:0 0 34px}
+.wlPrinciples{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:22px;border-top:1px solid #ecc57950;font-weight:600}
+.wlPrinciples b{display:block;font:500 11px/2 Cinzel,Georgia;letter-spacing:.04em}
+.wlLines{align-self:center}
+.wlLine{display:flex;gap:clamp(15px,2vw,36px);padding:22px 0}
+.wlLine:first-child{padding-top:0}
+.wlLine:last-child{padding-bottom:0}
+.wlLine+.wlLine{border-top:1px solid #daceb9}
+.wlLine>span{color:#986220;font:normal 26px/1.35 Georgia}
+#about .wlLine h3{font-size:22px;margin:0 0 6px;color:#173335}
+#about .wlLine p{line-height:1.8;margin:0;color:#445359}
+@media(max-width:920px){#about .wlStory{grid-template-columns:1fr}}
+@media(max-width:540px){#about .wlLead{padding:24px 18px}.wlPrinciples{font-size:14px;gap:8px}.wlPrinciples b{font-size:9px}.wlLine>span{font-size:21px}}
+.wlJourney{display:grid;grid-template-columns:1fr 2fr;gap:clamp(30px,6vw,102px)}
+#experience .wlNote h2{margin-bottom:16px}
+#experience .wlNote p{font-size:18px;line-height:1.9;color:#405354}
+#experience .wlTopics details{border:0;border-bottom:1px solid #d4c8b5;border-radius:0;background:transparent;padding:0;margin:0}
+#experience .wlTopics summary{display:flex;align-items:center;justify-content:space-between;list-style:none;cursor:pointer;padding:18px 0;font-size:21px;font-weight:600;color:#173335}
+.wlTopics summary::-webkit-details-marker{display:none}
+#experience .wlTopics summary:before{display:none}
+#experience .wlTopics summary:after{content:'+';display:grid;place-items:center;border-radius:50%;border:1px solid #bb955b;width:34px;height:34px;font:24px/1 Georgia;color:#79501c;transition:background .25s}
+#experience .wlTopics details[open] summary:after{content:'−';background:#173335;color:#f5d090;border-color:#173335}
+#experience .wlTopics details[open] summary{color:#855718}
+.wlPair{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin:0 0 24px}
+#experience .wlPair h3{font-size:17px;color:#173335;margin:0 0 5px}
+#experience .wlPair p{margin:0;color:#45545c;line-height:1.8}
+@media(prefers-reduced-motion:no-preference){.wlTopics details[open] .wlPair{animation:wlAppear .32s ease-out}@keyframes wlAppear{from{opacity:0;transform:translateY(5px)}}}
+@media(max-width:920px){.wlJourney{grid-template-columns:1fr;gap:10px}}
+@media(max-width:620px){.wlPair{grid-template-columns:1fr;gap:14px}#experience .wlTopics summary{font-size:18px}}

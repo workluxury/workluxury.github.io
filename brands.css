@@ -1,0 +1,30 @@
+#sub-brands{background:#f8f5ee}
+.brandPair{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:30px 0}
+.brandPair article{background:#fffdf8;border:1px solid #ded6c8;overflow:hidden;border-radius:14px}
+.brandCover{isolation:isolate;position:relative;display:flex;flex-direction:column;justify-content:end;min-height:230px;padding:26px;color:#fff;overflow:hidden}
+.brandCover img,.brandCover:after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .7s}
+.brandCover:after{content:'';z-index:-1;background:linear-gradient(0deg,#080d11ed,transparent 86%)}
+.brandCover:hover img{transform:scale(1.06)}
+.brandCover span{color:#ffdb9a;font-size:16px}.brandCover h3{font-size:clamp(22px,2vw,30px);margin:4px 0 0;color:white}
+.brandCover b{position:absolute;top:18px;inset-inline-end:20px;border:1px solid #fff9;background:#1013168c;border-radius:50%;width:38px;height:38px;display:grid;place-items:center;font-size:20px}
+.brandPair p{padding:21px 25px}
+.unitShow{display:grid;grid-template-columns:43% 57%;background:linear-gradient(120deg,#20292a,#111315);border-radius:15px;overflow:hidden;color:white}
+.unitNav{padding:clamp(22px,3vw,40px)}
+.unitNav h3{margin:0 0 8px;font-size:clamp(23px,2vw,30px);color:#f3d398}
+.unitNav p{color:#dfded9;margin-bottom:21px}
+.unitNav button{display:flex;width:100%;text-align:start;align-items:center;gap:16px;border-top:1px solid #ffffff30;padding:13px 5px;color:#f8f4eb;font-weight:500}
+.unitNav button span{font:14px Georgia;color:#ccaf77}
+.unitNav i{margin-inline-start:auto;font-style:normal;font-size:18px}
+.unitNav button:is([aria-pressed=true],:hover){color:#ffda90;border-color:#ebbd6a;background:linear-gradient(90deg,#ab864218,#e8bd6c20)}
+.unitPics{position:relative;min-height:380px}.unitPics article,.unitPics img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.unitPics article div{position:absolute;bottom:0;left:0;right:0;padding:95px 6% 7%;background:linear-gradient(transparent,#090c0ff5)}
+.unitPics article h4{font-size:24px;margin:0 0 6px;color:#ffe0a5}
+.unitPics article p{color:white}
+@media(max-width:850px){.brandPair,.unitShow{grid-template-columns:1fr}.brandCover{min-height:202px;padding:22px}.unitPics{min-height:320px}.unitNav{padding:22px}.unitNav button{padding:10px 6px}.brandPair p{padding:18px 20px}.unitPics article h4{font-size:21px}}
+body footer{background:linear-gradient(90deg,#070b10a6,#0c1319dc 40%,#0e1419ed 76%,#151618ec),url(riyadh.webp) left 55%/cover no-repeat;border-top:1px solid #d7b26f;position:relative}
+body footer .brand{color:#f6d498}
+body footer .quick a,body footer .law button{color:#f2d296}
+body footer .columns a,body footer p{color:#f4f0e8}
+body footer .columns a:hover,body footer .quick a:hover,body footer .law button:hover{color:white;text-decoration:underline;text-underline-offset:5px}
+body footer .wrap>.columns{border-color:#efce866e}
+@media(max-width:760px){body footer{background:linear-gradient(180deg,#080b0fd9,#090f14ed 55%,#080b0fb3),url(small.webp) 9% center/auto 100% no-repeat,#0e1215}}

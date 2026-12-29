@@ -1,0 +1,24 @@
+.hero .copy .actions{flex-wrap:wrap;gap:12px}
+.hero .copy .petroLink{display:inline-flex;align-items:center;color:#ffe09b;font-weight:600;border-bottom:1px solid #b98b42;padding:7px 2px;line-height:1.5}
+.hero .copy .petroLink:hover{color:#fff}
+.petroLink:focus-visible{outline:2px solid #f4c56d}
+.mega .allServices{grid-column:1/-1;padding:9px!important}
+.hero .ticks button{width:24px}
+.petroleum .scope10 .wrap{display:grid;grid-template-columns:40% minmax(0,1fr);gap:13px 6%}
+.petroleum .scope10 .wrap>img{grid-area:3/1;width:100%;border-radius:12px;aspect-ratio:1.65;object-fit:cover}
+.petroleum .scope10 .grid{grid-template-columns:1fr;gap:18px;grid-area:1/2/4/3}
+.petroleum .scope10 .grid article.card{display:grid;grid-template-columns:42px 1fr;gap:5px 10px;align-content:start;padding-top:13px}
+.petroleum .scopeNum{grid-row:1/3;padding:0}
+.petroleum .scope10 .grid article p{grid-column:2}
+.petroleum .scope10 .wrap>h2{margin:0}
+@media(max-width:900px){
+ .petroleum .scope10 .wrap{display:flex;flex-direction:column;align-items:stretch;gap:18px}
+ .petroleum .scope10 .wrap>img{max-height:290px}
+ .hero .copy .petroLink{font-size:15px}
+}
+@media(max-width:760px){
+ .hero .ticks button{width:clamp(21px,7vw,32px)}
+ .hero .copy .actions{gap:8px 10px}
+ .hero .copy .petroLink{flex-basis:auto;padding:4px 0}
+}
+@media(max-width:360px){.hero .ticks button{width:20px}.hero .ticks button[aria-pressed=true]:after{width:14px}}

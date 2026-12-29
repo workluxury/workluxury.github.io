@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
 Sitemap: https://workluxury.github.io/sitemap.xml

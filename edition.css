@@ -1,0 +1,89 @@
+/* Service pages */
+main .intro:not(.scene){background:radial-gradient(ellipse at 12% 100%,#1a3333,transparent 60%),linear-gradient(120deg,#171719,#0b0b0d);border-bottom:1px solid #a68956}
+main .intro:not(.scene) .wrap{border-inline-start:2px solid #cbab72;padding-inline-start:clamp(18px,3vw,52px)}
+main .intro:not(.scene) p{max-width:760px;line-height:1.8}
+main.servicePage .intro.scene,html[lang=en] main.servicePage .intro.scene{position:relative;isolation:isolate;overflow:hidden;padding:clamp(42px,5vw,80px) 0;background:#101113;color:#e6d4b5;border-bottom:1px solid #b58b49}
+.servicePage .intro.scene:before{content:"";position:absolute;inset:0;inset-inline-start:47%;background:var(--scene) center/cover no-repeat;z-index:-2}
+.servicePage .intro.scene:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#0d10130d 18%,#101113 54%),linear-gradient(0deg,#0f111478,transparent 42%)}
+html[lang=en] .servicePage .intro.scene:after{transform:scaleX(-1)}
+.servicePage .intro.scene .wrap{padding-inline-end:41%;line-height:1.6;font-size:14px}
+.serviceMark{display:block;direction:ltr;text-align:left;font:500 13px Cinzel,Georgia;letter-spacing:.18em;color:#ebc17c;margin-bottom:19px}
+html[lang=ar] .serviceMark{text-align:right}
+.servicePage .intro h1{color:#fff9f0;line-height:1.32;font-size:clamp(32px,3.35vw,60px);max-width:19em}
+.servicePage .intro p{color:#eeeae2;font-size:clamp(16px,1.25vw,21px);line-height:1.85;margin:0 0 22px}
+.servicePage .intro .actions{display:flex;flex-wrap:wrap;gap:16px}
+.servicePage .intro .btn,.servicePage .start10 .btn{background:linear-gradient(105deg,#f5d699,#c9984c);color:#191610;border:none;font-weight:600}
+.servicePage .intro .btn+.btn{background:none;color:#f2cf8c;border:1px solid #c7a267}
+.scopeLink{padding:10px 0}
+.servicePage section{padding-block:clamp(44px,5vw,74px)}
+.servicePage .scope10{background:linear-gradient(180deg,#eee7da,#fffcf7 45%)}
+.servicePage .scope10 .wrap,.servicePage .start10 .wrap{display:grid;grid-template-columns:30% minmax(0,1fr);column-gap:5%}
+.servicePage :is(.scope10,.start10) .wrap>small{grid-area:1/1;margin:0}
+.servicePage :is(.scope10,.start10) .wrap>h2{grid-area:2/1;margin:12px 0 0;font-size:clamp(26px,2.6vw,41px)}
+.scope10 .grid{grid-area:1/2/4/3;grid-template-columns:1fr 1fr;margin:0;gap:clamp(24px,4vw,70px)}
+.scope10 .grid .card{background:none;box-shadow:none;transform:none;border:0;border-radius:0;padding:0;border-top:1px solid #c4a16a;gap:10px}
+.scopeNum{color:#94632b;font:24px/1.35 Georgia;padding-top:14px}
+.scope10 .card h3,.scope10 .card p{margin:0}
+.servicePage .start10{background:linear-gradient(115deg,#10292b,#121516 74%);color:white}
+.start10 .wrap>h3{grid-area:1/2/3/3;line-height:1.8;font-weight:500;font-size:clamp(18px,1.65vw,24px);margin:0;align-self:center}
+.start10 .wrap>.actions,.start10 details{grid-column:2}
+.start10 .wrap>.actions{margin:20px 0;flex-wrap:wrap}
+.servicePage .start10 :is(h2,h3,p){color:#fffaf3}
+.servicePage .start10 :is(small,summary){color:#edc582}
+.servicePage .start10 details{background:none;border-color:#b992554d}
+.servicePage .more10 .card{padding:24px;border-inline-start:2px solid #c9a565}
+.servicePage .extra10:not(:has(.financeCards)){padding:28px 0;background:#f2e9da}
+.extra10:not(:has(.financeCards)) .wrap{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
+.extra10:not(:has(.financeCards)) h2{font-size:23px;margin:0}
+.reference10:is(.guide,.policy) section{padding-block:32px}
+.reference10:is(.guide,.policy) section .wrap{max-width:940px;border-inline-start:2px solid #d5b47c;padding-inline-start:26px}
+.reference10:is(.guide,.policy) section h2{font-size:clamp(23px,2.2vw,36px);margin-bottom:10px}
+.reference10 section p{line-height:1.95}
+.reference10 small:empty,.servicePage small:empty{display:none}
+#about,#sub-brands,#articles{background:linear-gradient(#f5efe6,#fffcf7 30%,#fffcf7 75%,#f5efe6)}
+#services,#experience,#portfolio{background:linear-gradient(180deg,#ebe3d6,#faf7ef 14%,#faf7ef 88%,#eee5d7)}
+#medical,#profile,#partners{border-block:1px solid #b6925d80}
+#services .sectorPicker .card .sector{height:auto;aspect-ratio:1.82;object-fit:cover}
+.hero .panorama .sceneLayer:not(.sceneCity) img{transform:none}
+html[lang=en] .hero .panorama .sceneLayer:not(.sceneCity) img{transform:scaleX(-1)}
+@media(max-width:900px){
+ .servicePage .scope10 .wrap,.servicePage .start10 .wrap{display:block}
+ .servicePage :is(.scope10,.start10) .wrap>h2{margin:8px 0 24px}
+ .servicePage .intro.scene .wrap{padding-inline-end:32%}
+}
+@media(max-width:700px){
+ main.servicePage .intro.scene,html[lang=en] main.servicePage .intro.scene{padding:26px 0 clamp(190px,58vw,310px)}
+ .servicePage .intro.scene .wrap{padding:0}
+ .servicePage .intro.scene:before{inset:auto 0 0;height:clamp(190px,60vw,326px);background-position:center}
+ .servicePage .intro.scene:after{background:linear-gradient(#101113,transparent 34%);inset:auto 0 0;height:clamp(190px,60vw,326px)}
+ .servicePage .intro h1{margin:12px 0;font-size:30px}
+ .servicePage .intro p{margin:0 0 15px;font-size:16px}
+ .serviceMark{margin-bottom:10px;font-size:11px}
+ .scope10 .grid{grid-template-columns:1fr;gap:18px}
+ .scope10 .grid .card{display:grid;grid-template-columns:auto 1fr;column-gap:15px;padding-top:12px}
+ .scopeNum{grid-row:1/3;padding:0;font-size:20px}
+ .servicePage section{padding-block:32px}
+ .servicePage .actions{gap:10px}
+ .servicePage .btn{padding:11px 13px;font-size:14px}
+ main .intro:not(.scene) p{font-size:16px}
+ #about,#profile,#services,#medical,#experience,#sub-brands,#partners,#portfolio,#faq,#articles,#offices,#maps,#request{padding-block:30px}
+ #services .sectorPicker .card .sector{height:auto}
+ .wlLine{padding-block:14px}
+ #about .wlLine p,.wlPair p,#experience .wlNote p{font-size:15px;line-height:1.7}
+ #about .wlLead p{margin-bottom:19px;line-height:1.7}
+ #about .wlStory{gap:20px}
+ #medical .oldmed{gap:10px}
+ #medical .oldmed button{padding:9px 0}
+ #articles .grid{display:grid;grid-auto-flow:column;grid-auto-columns:86%;grid-template-columns:none;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:#bc9a61 transparent}
+ #articles .grid>*{scroll-snap-align:start}
+ #faq details{padding-block:10px}
+ #maps iframe{height:276px}
+ #profile .wrap>p{margin-bottom:14px}
+}
+@media(min-width:701px){
+ .servicePage .intro.scene:after{background:linear-gradient(90deg,#0d10130d 16%,#101113 52%),linear-gradient(0deg,#0f111478,transparent 42%)}
+ .servicePage .intro.scene .wrap>p{max-width:100%;width:100%}
+}
+@media(max-width:700px){
+ main.servicePage .intro.scene,html[lang=en] main.servicePage .intro.scene{padding-bottom:calc(clamp(190px,60vw,326px) + 16px)}
+}
